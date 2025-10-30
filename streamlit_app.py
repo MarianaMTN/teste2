@@ -94,5 +94,6 @@ if opcao:
 
     with col2:
         if st.button("❌ Não, obrigado.", key="nao"):
-            st.info("Tudo bem! Você pode escolher outro tipo de aço acima 😊")
+            
+
 
